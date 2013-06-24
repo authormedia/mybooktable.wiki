@@ -1,4 +1,4 @@
-Welcome to the mybooktable wiki! We have tutorials and documentation on the following subjects:
+Welcome to the MyBookTable wiki! We have tutorials and documentation on the following subjects:
 
 ### Templating
 [Fixing Theme Problems](https://github.com/castlemediagroup/mybooktable/wiki/Fixing-Theme-Problems)
