@@ -31,7 +31,6 @@ mbt_single_book_meta
 mbt_single_book_blurb  
 mbt_single_book_buybuttons  
 mbt_single_book_overview  
-mbt_single_book_series  
 
 ### Book Excerpt Hooks
 mbt_book_excerpt  
@@ -60,7 +59,6 @@ mbt_get_book_blurb
 mbt_get_book_series_list  
 mbt_get_book_authors_list  
 mbt_get_book_genres_list  
-mbt_get_book_series_box  
 
 ### Book Archive Filters
 mbt_get_book_archive_image  
