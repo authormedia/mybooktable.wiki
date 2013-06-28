@@ -31,7 +31,6 @@ The following template files can be found within the `/mybooktable/templates/` d
 	* images.php
 	* meta.php
 	* price.php
-	* series.php
 	* socialmedia-badges.php
 	* title.php
 * **single-book/**
@@ -44,15 +43,12 @@ The following template files can be found within the `/mybooktable/templates/` d
 	* meta.php
 	* overview.php
 	* price.php
-	* series.php
 	* socialmedia-badges.php
 	* socialmedia-bar.php
 	* title.php
 * archive-book.php
 * excerpt-book.php
 * single-book.php
-* content-after.php
-* content-before.php
 * wrapper-end.php
 * wrapper-start.php
 
