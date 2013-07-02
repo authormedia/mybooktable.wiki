@@ -1,5 +1,3 @@
-# Templating System
-
 The template files of MyBookTable contain the markup and template structure for the front-end of your MyBookTable page. If you open these files you'll notice they all contain many hooks which will allow you to add / move content without having to edit the template files themselves. This method protects even further against any upgrade issues as the template files can be left completely untouched.
 
 Alternatively, you can edit these files in an upgrade safe way through overrides. Simply copy it into a `mybooktable` directory within your theme, keeping the same file structure.
