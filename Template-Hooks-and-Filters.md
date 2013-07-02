@@ -44,8 +44,8 @@ mbt_book_excerpt_blurb
 mbt_book_excerpt_buybuttons  
 
 ### General Book Filters
-mbt_book_image  
-mbt_book_placeholder_image  
+mbt_get_book_image_src  
+mbt_get_placeholder_image_src  
 mbt_get_book_image  
 mbt_get_book_price  
 mbt_get_book_sample_url  
