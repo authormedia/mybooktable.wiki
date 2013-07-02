@@ -1,5 +1,3 @@
-# Customizing Buy Button Editors
-
 The `mbt_buybutton_editor` filter allows you to modify or override the default Buy Button editor. Generally this is done on a per-store basis, but it can also be used to globally change all the editors.
 
 The filter provides four arguments:
