@@ -1,5 +1,3 @@
-# Fixing Theme Problems
-
 As long as Compatability Mode is turned on, MyBookTable should integrate nicely with most WordPress themes. However some themes will show incorrect elements or strage layouts on MyBookTable pages.
 
 The first thing you can do to try to resolve this is to try taking the plugin out of Compatability Mode and seeing if that works better for you. This can actually solve layout issues on some themes, however with most themes using MyBookTable without Compatibility Mode will break your layout on MyBookTable pages by shifting your sidebars or page contents into incorrect positions. This happens because without Compatability Mode turned on MyBookTable uses templates of its own to display these pages and its impossible for MyBookTable to know exactly what markup your theme uses.
