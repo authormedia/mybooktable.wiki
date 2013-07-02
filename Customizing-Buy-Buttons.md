@@ -1,5 +1,3 @@
-# Customizing Buy Buttons
-
 There are two primary ways of modifying how Buy Buttons display, the `mbt_filter_buybutton_data` filter, which allows you to temporarily modify the Buy Button's data before it is displayed, and the `mbt_format_buybutton` filter, which lets you filter the entire button output.
 
 ### Filtering Buy Button Data
