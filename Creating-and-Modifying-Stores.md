@@ -1,5 +1,3 @@
-# Creating and Modifying Stores
-
 MyBookTable includes an easy-to-use API for developers to add and modify the stores that the plugin supports. This is done mostly through the `mbt_stores` filter, which filters over the array of all stores. This allows you to insert a new store by adding an element to the array, remove an existing store by removing it's element, or modify a store by changing it's element data.
 
 ### Adding a New Store
