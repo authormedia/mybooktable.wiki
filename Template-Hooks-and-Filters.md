@@ -1,5 +1,5 @@
 ### General Hooks
-mbt_template_folders
+mbt_template_folders  
 mbt_content_wrapper_start  
 mbt_content_wrapper_end  
 
