@@ -19,6 +19,8 @@ You can save any information you want in the Buy Button's data, but there are so
 * `editor_desc`: Used to override the default description used in the Buy Button editor for the store.
 * `search`: This is an optional field that should contain the URL for the search page of the store. This will be displayed on the Buy Button Editor of the store to allow users to quickly search for the book they are creating the Buy Button for.
 
+> **Note:** You will probably have to [Override the Buy Button Output](https://github.com/authormedia/mybooktable/wiki/Customizing-Buy-Buttons#overriding-buy-button-output) for your store in order to have it show up properly. By default, MyBookTable only looks in the plugin's built in images folder for buy button images, so a new store will not have a buy button image associated with it.
+
 ### Modifying or Removing a Store
 
 Modifying or removing existing stores is an easy process, simply change the appropriate array element in the desired way.
