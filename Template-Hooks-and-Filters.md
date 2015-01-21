@@ -51,13 +51,16 @@ mbt_get_book_sample_url
 mbt_get_book_sample  
 mbt_get_book_socialmedia_badges  
 mbt_get_book_socialmedia_bar  
-mbt_format_buybuttons  
+mbt_get_buybuttons  
 mbt_read_more  
 mbt_read_more_text  
 mbt_get_book_blurb  
+mbt_get_book_publisher  
+mbt_get_book_publication_year  
 mbt_get_book_series_list  
 mbt_get_book_authors_list  
 mbt_get_book_genres_list  
+mbt_get_book_tags_list  
 
 ### Book Archive Filters
 mbt_get_book_archive_image  
