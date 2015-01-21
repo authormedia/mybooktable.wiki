@@ -10,3 +10,4 @@ mbt_book_rewrite_name - Allows you to change the book post type rewrite slug, de
 mbt_author_rewrite_name - Allows you to change the author taxonomy rewrite slug, defaults to 'authors'  
 mbt_genre_rewrite_name - Allows you to change the genre taxonomy rewrite slug, defaults to 'genre'  
 mbt_series_rewrite_name - Allows you to change the series taxonomy rewrite slug, defaults to 'series'  
+mbt_css - Allows you to override the CSS file used by MyBookTable  
