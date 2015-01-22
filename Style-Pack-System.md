@@ -1,4 +1,4 @@
-MyBookTable includes a Style Pack API that allows you to create new Style Packs that modify how your Buy Buttons look and feel and to override the existing styles included in MyBookTable.
+MyBookTable includes a Style Pack system that allows you to create new Style Packs that modify how your Buy Buttons look and feel and to override the existing styles included in MyBookTable.
 
 ### Anatomy of a Style Pack
 
