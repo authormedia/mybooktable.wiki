@@ -43,7 +43,10 @@ You can do this by adding to the `mbt_style_folders` filter, which filters over 
 **Example:**
 ```
 function add_new_style_folder($folders) {
-	$folders[] = array('dir' => '/path/to/new/style/folder/', 'url' => 'http://url/of/new/style/folder');
+	$folders[] = array(
+		'dir' => '/path/to/new/style/folder/',
+		'url' => 'http://url/of/new/style/folder'
+	);
 	return $folders;
 }
 add_filter('mbt_style_folders', 'add_new_style_folder');
