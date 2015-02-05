@@ -28,12 +28,11 @@ Grid View is a new feature available in the [Professional and Developer Upgrades
 
 By default Grid View overrides the following templates:
 
-* **mybooktable/**
-	* excerpt-book.php
-	* **excerpt-book/**
-		* after.php
-		* before.php
-		* images.php
+* excerpt-book.php
+* **excerpt-book/**
+	* after.php
+	* before.php
+	* images.php
 
 If you are a theme developer and wish to change how your theme looks in Grid View, you can add a custom `mybooktable_gridvew` template folder to your theme and use it to override the Grid View templates like so:
 
