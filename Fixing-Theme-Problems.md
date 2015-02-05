@@ -35,7 +35,7 @@ By default Grid View overrides the following templates:
 		* before.php
 		* images.php
 
-If you are a theme developer and wish to change how your theme looks in Grid View, you can customize Grid View with your own templates like so:
+If you are a theme developer and wish to change how your theme looks in Grid View, you can add a custom `mybooktable_gridvew` template folder to your theme and use it to override the Grid View templates like so:
 
 	function yourtheme_add_gridview_template_folder($folders) {
 		$folders[] = get_template_directory().'/mybooktable_gridview/';
