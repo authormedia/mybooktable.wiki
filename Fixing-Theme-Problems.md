@@ -21,3 +21,18 @@ But this varies somewhat between themes. The wrapper code is everything *around*
 Once you have found your wrapper code, you want to copy the starting wrapper code the into a `wrapper-start.php` file and the ending wrapper code into a `wrapper-end.php` file. All theme-specific MyBookTable templates go in a `mybooktable` folder in your theme, so the wrapper-start template should be saved at `wp-content/themes/YOURTHEME/mybooktable/wrapper-start.php` and similarly the wrapper-end template should be saved at `wp-content/themes/YOURTHEME/mybooktable/wrapper-end.php`.
 
 Once you've created these two files MyBookTable should work properly with your theme without Compatability Mode.
+
+### Grid View compatability
+
+Grid View is a new feature available in the [Professional and Developer Upgrades](http://www.authormedia.com/mybooktable/upgrades/) for MyBookTable 2.0. This feature overrides some templates used by the default MyBookTable layout to display books in a grid instead of a simple vertical list, which is much more efficient for users with large numbers of books.
+
+However, these overrides have the potential to conflict with your [MyBookTable theme templates](https://github.com/authormedia/mybooktable/wiki/Template-System-Overview) if you have overridden any of the following templates:
+
+* **mybooktable/**
+	* excerpt-book.php
+	* **excerpt-book/**
+		* after.php
+		* before.php
+		* images.php
+
+If you want to enable Grid View, you can fix this either by deleting these files from your theme's *mybooktable* folder, or by copy/pasting the templates from your MyBookTable Upgrade plugin's *gridview_templates* folder into your theme's *mybooktable* folder.
