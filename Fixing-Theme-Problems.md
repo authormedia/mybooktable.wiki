@@ -26,7 +26,7 @@ Once you've created these two files MyBookTable should work properly with your t
 
 Grid View is a new feature available in the [Professional and Developer Upgrades](http://www.authormedia.com/mybooktable/upgrades/) for MyBookTable 2.0. This feature overrides some templates used by the default MyBookTable layout to display books in a grid instead of a simple vertical list, which is much more efficient for users with large numbers of books.
 
-However, these overrides have the potential to conflict with your [MyBookTable theme templates](https://github.com/authormedia/mybooktable/wiki/Template-System-Overview) if you have overridden any of the following templates:
+By default Grid View overrides the following templates:
 
 * **mybooktable/**
 	* excerpt-book.php
@@ -35,4 +35,12 @@ However, these overrides have the potential to conflict with your [MyBookTable t
 		* before.php
 		* images.php
 
-If you want to enable Grid View, you can fix this either by deleting these files from your theme's *mybooktable* folder, or by copy/pasting the templates from your MyBookTable Upgrade plugin's *gridview_templates* folder into your theme's *mybooktable* folder.
+If you are a theme developer and wish to change how your theme looks in Grid View, you can customize Grid View with your own templates like so:
+
+	function yourtheme_add_gridview_template_folder($folders) {
+		$folders[] = get_template_directory().'/mybooktable_gridview/';
+		return $folders;
+	}
+	if(function_exists('mbt_get_setting') and mbt_get_setting('enable_gridview')) {
+		add_filter('mbt_template_folders', 'yourtheme_add_gridview_template_folder');
+	}
