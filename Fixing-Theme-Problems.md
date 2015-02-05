@@ -16,7 +16,7 @@ and usually ends with:
 
 But this varies somewhat between themes. The wrapper code is everything *around* The Loop, which means that everything **before** The Loop will be your starting wrapper code and everything **after** The Loop will be your ending wrapper code.
 
-### Creating the templates
+## Creating the templates
 
 Once you have found your wrapper code, you want to copy the starting wrapper code the into a `wrapper-start.php` file and the ending wrapper code into a `wrapper-end.php` file. All theme-specific MyBookTable templates go in a `mybooktable` folder in your theme, so the wrapper-start template should be saved at `wp-content/themes/YOURTHEME/mybooktable/wrapper-start.php` and similarly the wrapper-end template should be saved at `wp-content/themes/YOURTHEME/mybooktable/wrapper-end.php`.
 
