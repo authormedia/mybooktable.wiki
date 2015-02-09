@@ -61,6 +61,10 @@ mbt_get_book_series_list
 mbt_get_book_authors_list  
 mbt_get_book_genres_list  
 mbt_get_book_tags_list  
+mbt_get_book_series_box  
+mbt_book_series_box_title  
+mbt_get_find_bookstore_box  
+mbt_get_reviews_box  
 
 ### Book Archive Filters
 mbt_get_book_archive_image  
