@@ -32,7 +32,9 @@ MyBookTable looks in the currently chosen Style Pack for Buy Button images by se
 * `indiebound_button.png`
 * `sba_button.png` (Signed by the Author)
 
-You can include any custom CSS in the Style Pack by adding a `styles.css` file. Note that this can be important for overriding the Universal Buy Button styles so your Style Pack can have full compatibility with the MyBookTable Pro and Dev Add-ons.
+You can include any custom CSS in the Style Pack by adding a `styles.css` file. Note that this can be important for overriding the Universal Buy Button styles so your Style Pack can have full compatibility with the MyBookTable Pro and Dev Upgrades.
+
+Once finished with your style pack, you can package it up for distribution by compressing it into a standard Zip file. Be sure that you compress the *contents* of your style pack, not the containing style pack folder, or MyBookTable will not be able to read it properly. You can then upload the style pack to your site using the "Upload New Style Pack" button on your MyBookTable style settings tab.
 
 ### Adding a Custom Style Folder
 
