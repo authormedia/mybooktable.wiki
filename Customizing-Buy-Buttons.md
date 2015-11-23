@@ -23,7 +23,9 @@ add_filter('mbt_filter_buybutton_data', 'filter_my_buybutton_data', 10, 2);
 
 ### Overriding Buy Button Output
 
-Using the `mbt_format_buybutton` sometimes requires you to write more code, but it allows you to change any aspect of how your Buy Button displays or even completely replace it with your own output.
+By default, MyBookTable looks in your currently selected [Style Pack](https://github.com/authormedia/mybooktable/wiki/Style-Pack-System) for an image to display for your store. To do this it searches for an image called `<store name>_button.png`. So for example, the Amazon Buy Button image would be named `amazon_button.png` in the Style Pack. You can override this image by creating a [Custom Style Folder](https://github.com/authormedia/mybooktable/wiki/Style-Pack-System#adding-a-custom-style-folder), or you can completely change the functionality of how your Buy Button is output using the filter below.
+
+Using the `mbt_format_buybutton` filter sometimes requires you to write more code, but it allows you to change any aspect of how your Buy Button displays or even completely replace it with your own output.
 
 **Example:**
 ```php
