@@ -2,7 +2,7 @@ MyBookTable includes a Style Pack system that allows you to create new Style Pac
 
 ### Anatomy of a Style Pack
 
-Style Packs are simply folders with two things in them: images for the Buy Buttons, and a CSS file to override any other MyBookTable styles. The name of this folder is used as the Style Pack's name. It's recommended that Style Packs stay limited to affecting the display of the Buy Buttons, since modifying other plugin styles can have mixed results when used with a variety of themes, but no hard restrictions are placed on what you can override.
+Style Packs are folders with three things in them: images for the Buy Buttons, a CSS file to override other MyBookTable styles, and a readme file that contains metadata about the Style Pack. The name of this folder is used as the Style Pack's name, unless it is otherwise specified in the readme file. It's recommended that Style Packs stay limited to affecting the display of the Buy Buttons, since modifying other plugin styles can have mixed results when used with a variety of themes, but no hard restrictions are placed on what you can override.
 
 MyBookTable looks in the currently chosen Style Pack for Buy Button images by searching for an image called `<store name>_button.png`. So for example, the Amazon Buy Button image would be named `amazon_button.png` in the Style Pack. You should support at least the following default stores in any new Style Packs you create:
 
@@ -33,6 +33,16 @@ MyBookTable looks in the currently chosen Style Pack for Buy Button images by se
 * `sba_button.png` (Signed by the Author)
 
 You can include any custom CSS in the Style Pack by adding a `styles.css` file. Note that this can be important for overriding the Universal Buy Button styles so your Style Pack can have full compatibility with the MyBookTable Pro and Dev Upgrades.
+
+The `readme.txt` file is used to provide MyBookTable with metadata about your Style Pack, such as a longer name, it's author, and it's version number. This file is optional, but it is highly recommended you include it with your style packs. Note that the readme must be in a standard format in order to be properly read by MyBookTable; You can see an example of what your readme should look like below:
+
+```
+Style Pack Name: My New Style Pack
+Style Pack URI: http://www.example.com/
+Author: John Smith
+Author URI: http://www.example.com
+Version: 1.0.0
+```
 
 Once finished with your style pack, you can package it up for distribution by compressing it into a standard Zip file. Be sure that you compress the *contents* of your style pack, not the containing style pack folder, or MyBookTable will not be able to read it properly. You can then upload the style pack to your site using the "Upload New Style Pack" button on your MyBookTable style settings tab.
 
@@ -79,3 +89,7 @@ For example, say you have the following Style Pack folders:
 In this example, if the "Blue Style Pack" style is currently being used, when MyBookTable is looking for the Amazon Buy Button image, it will find it in the first Style Pack folder since it exists in the Partial Style Pack for "Blue Style Pack" in that folder. However when searching for the Barnes & Noble or Goodreads Buy Button images, it will fail to find them in the first Style Pack folder, so it will continue onto the second Style Pack folder and find the images in that folder's Style Pack and use them instead. Style Pack Folder 3 would never be used here because MyBookTable would always find the images in Style Pack Folder 2 first. If MyBookTable is unable to find the image in any of the Style Pack folders, it will fall back to using the "Default" Style Pack in the plugin Style Pack folder.
 
 If you are having trouble getting MyBookTable to look in your custom Style Pack folder for your Buy Button images, make sure that your folder is showing up in the `mbt_style_folders` array first and that the correct Style Pack is selected to display on your site in Display Settings.
+
+### Child Style Packs
+
+You can create "child" Style Packs that only override some of their parent Style Pack's button images by adding a "Template: <parent pack folder name>" entry into your Style Pack's `readme.txt` file. MyBookProgress will first look in the child pack's folders to find a buy button image, and will then search it's parent's folders for the image if it is not found. You can use this to easily create a new Style Pack that overrides one or two buy button images in an existing Style Pack without having to copy all the buy button images into your new Style Pack.
