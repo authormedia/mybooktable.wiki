@@ -9,7 +9,8 @@ Welcome to the MyBookTable wiki! We have tutorials and documentation on the foll
 ### Stores and Buy Buttons
 [Creating and Modifying Stores](https://github.com/castlemediagroup/mybooktable/wiki/Creating-and-Modifying-Stores)  
 [Customizing Buy Button Editors](https://github.com/castlemediagroup/mybooktable/wiki/Customizing-Buy-Button-Editors)  
-[Customizing Buy Buttons](https://github.com/castlemediagroup/mybooktable/wiki/Customizing-Buy-Buttons)
+[Customizing Buy Buttons](https://github.com/castlemediagroup/mybooktable/wiki/Customizing-Buy-Buttons)  
+[Buy Buttons Hooks and Filters](https://github.com/authormedia/mybooktable/wiki/Buy-Button-Hooks-and-Filters)
 
 ### Other
 [General Hooks and Filters](https://github.com/authormedia/mybooktable/wiki/General-Hooks-and-Filters)
