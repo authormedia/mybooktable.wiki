@@ -21,8 +21,6 @@ This hook happens after a MyBookTable page when MyBookTable is not in Compatabil
 ### Book Archive Hooks
 mbt_book_archive_content  
 mbt_before_book_archive  
-mbt_before_book_archive  
-mbt_after_book_archive  
 mbt_after_book_archive  
 mbt_book_archive_header  
 mbt_book_archive_header_image  
@@ -35,8 +33,6 @@ mbt_after_book_archive_loop
 ### Single Book Hooks
 mbt_single_book_content  
 mbt_before_single_book  
-mbt_before_single_book  
-mbt_after_single_book  
 mbt_after_single_book  
 mbt_single_book_images  
 mbt_single_book_title  
