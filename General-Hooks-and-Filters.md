@@ -1,7 +1,3 @@
-### Settings
-mbt_settings - Allows you to filter the MyBookTable settings as they are retrieved from the database  
-mbt_update_settings - Allows you to filter the MyBookTable settings as they are saved to the database  
-
 ### Frontend Changes
 mbt_image_url - Allows you to filter the images used for Buy Buttons and other frontend styling  
 mbt_style_folders - Allows you to filter the folders used to look for plugin styles    
