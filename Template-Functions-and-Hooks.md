@@ -56,12 +56,13 @@ mbt_book_excerpt_buybuttons
 ### General Book Filters
 mbt_get_book_image_src  
 mbt_get_placeholder_image_src  
+mbt_get_book_image_srcset  
 mbt_get_book_image  
 mbt_get_book_price  
-mbt_get_book_sample_url  
 mbt_get_book_sample  
 mbt_get_book_socialmedia_badges  
 mbt_get_book_socialmedia_bar  
+mbt_get_book_socialmedia_buttons  
 mbt_get_buybuttons  
 mbt_read_more  
 mbt_read_more_text  
@@ -72,10 +73,9 @@ mbt_get_book_series_list
 mbt_get_book_authors_list  
 mbt_get_book_genres_list  
 mbt_get_book_tags_list  
-mbt_get_book_series_box  
-mbt_book_series_box_title  
-mbt_get_find_bookstore_box  
-mbt_get_reviews_box  
+mbt_get_book_series_books  
+mbt_get_find_bookstore_form  
+mbt_get_reviews  
 
 ### Book Archive Filters
 mbt_get_book_archive_image  
