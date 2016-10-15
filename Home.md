@@ -3,7 +3,7 @@ Welcome to the MyBookTable wiki! We have tutorials and documentation on the foll
 ### Templating and Styling
 [Fixing Theme Problems](https://github.com/castlemediagroup/mybooktable/wiki/Fixing-Theme-Problems)  
 [Template System Overview](https://github.com/castlemediagroup/mybooktable/wiki/Template-System-Overview)  
-[Template Hooks and Filters](https://github.com/castlemediagroup/mybooktable/wiki/Template-Hooks-and-Filters)  
+[Template Functions and Hooks](https://github.com/castlemediagroup/mybooktable/wiki/Template-Functions-and-Hooks)  
 [Style Pack System](https://github.com/castlemediagroup/mybooktable/wiki/Style-Pack-System)  
 
 ### Stores and Buy Buttons
