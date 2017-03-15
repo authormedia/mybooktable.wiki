@@ -5,6 +5,7 @@ Welcome to the MyBookTable wiki! We have tutorials and documentation on the foll
 [Template System Overview](https://github.com/castlemediagroup/mybooktable/wiki/Template-System-Overview)  
 [Template Functions and Hooks](https://github.com/castlemediagroup/mybooktable/wiki/Template-Functions-and-Hooks)  
 [Style Pack System](https://github.com/castlemediagroup/mybooktable/wiki/Style-Pack-System)  
+[Template Override Examples](https://github.com/castlemediagroup/mybooktable/wiki/Template-Override-Examples)  
 
 ### Stores and Buy Buttons
 [Creating and Modifying Stores](https://github.com/castlemediagroup/mybooktable/wiki/Creating-and-Modifying-Stores)  
