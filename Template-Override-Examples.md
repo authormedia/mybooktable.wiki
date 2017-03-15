@@ -1,13 +1,13 @@
 # Override Archive Title
 
-Many people often want to remove the taxonomy indicators that show up before the term title on the MyBookTable taxonomy archive page. The following example removes the "Genre:" indicator on genre archive pages. You can make this work by replacing 'mbt_genre' with the appropriate taxonomy slug (Authors: 'mbt_author', Series: 'mbt_series', Tags: 'mbt_tag').
+You can use the following snippet to remove the taxonomy indicators that show up before the term title on the MyBookTable taxonomy archive page. The following example removes the "Genre:" indicator on genre archive pages. You can make this work by replacing 'mbt_genre' with the appropriate taxonomy slug (Authors: 'mbt_author', Series: 'mbt_series', Tags: 'mbt_tag').
 
 ```
 function mytheme_override_archive_title($output) {
- if(is_tax('mbt_genre')) {
-  $output = get_queried_object()->name;
- }
- return $output;
+    if(is_tax('mbt_genre')) {
+        $output = get_queried_object()->name;
+    }
+    return $output;
 }
 add_filter('mbt_get_book_archive_title', 'mytheme_override_archive_title');
 ```
