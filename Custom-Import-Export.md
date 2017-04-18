@@ -28,7 +28,7 @@ MyBookTable has a custom JSON import/export tool you can access from MyBookTable
             "series": [ string ], // See authors
             "genres": [ string ], // See authors
             "tags": [ string ], // See authors
-            "price": string, // Formatted book price (eg. $132.16)
+            "price": string, // Formatted book price (eg. "$132.16")
             "sale_price": string, // Formatted book sale price
             "unique_id_isbn": string, // Book ISBN (10 or 13 digit)
             "unique_id_asin": string, // Book ASIN
