@@ -14,5 +14,5 @@ Welcome to the MyBookTable wiki! We have tutorials and documentation on the foll
 [Buy Buttons Hooks and Filters](https://github.com/authormedia/mybooktable/wiki/Buy-Button-Hooks-and-Filters)
 
 ### Other
-[General Hooks and Filters](https://github.com/authormedia/mybooktable/wiki/General-Hooks-and-Filters)
+[General Hooks and Filters](https://github.com/authormedia/mybooktable/wiki/General-Hooks-and-Filters)  
 [Custom Import/Export](https://github.com/authormedia/mybooktable/wiki/Custom-Import-Export)
