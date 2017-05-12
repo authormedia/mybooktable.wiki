@@ -4,12 +4,12 @@
 You can use this to add a custom folder that MyBookTable will look in when finding templates to render for your books.
 > **Example:**
 > ```
-function yourtheme_add_template_folder($folders) {
-    $folders[] = get_template_directory().'/mybooktable_templates/';
-    return $folders;
-}
-add_filter('mbt_template_folders', 'yourtheme_add_template_folder');
-```
+> function yourtheme_add_template_folder($folders) {
+>     $folders[] = get_template_directory().'/mybooktable_templates/';
+>     return $folders;
+> }
+> add_filter('mbt_template_folders', 'yourtheme_add_template_folder');
+> ```
 > (Note: MyBookTable will already look in the current theme directory for a "mybooktable" folder when looking for templates.
 
 ### mbt_content_wrapper_start
