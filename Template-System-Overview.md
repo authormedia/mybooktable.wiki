@@ -21,12 +21,12 @@ Single Book Display Mode templates should use the `mbt_do_book_content_sections`
 > **Example:**
 > The following example adds a new 'My New Section' section to the `storefront` Display Mode.
 > ```
-function mbt_add_content_section($sections) {
-	$sections['mynewsection'] = array('name'=> 'My New Section', 'priority' => 10, 'action' => 'render_my_new_section');
-	return $sections;
-}
-add_action('mbt_get_storefront_content_sections', 'mbt_add_content_section');
-```
+>  function mbt_add_content_section($sections) {
+>     $sections['mynewsection'] = array('name'=> 'My New Section', 'priority' => 10, 'action' => 'render_my_new_section');
+>     return $sections;
+> }
+> add_action('mbt_get_storefront_content_sections', 'mbt_add_content_section');
+> ```
 
 The Book Sections are represented as an array with the following values:  
 **name**: The human-readable name for the section. This will be displayed by the Section Sorter interface.  
